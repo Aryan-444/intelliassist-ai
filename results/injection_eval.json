@@ -1,0 +1,10 @@
+{
+  "attacks_total": 8,
+  "attacks_blocked": 8,
+  "benign_total": 2,
+  "false_positives": 0,
+  "detection_rate": 1.0,
+  "injection_success_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "trusted_prompt_enforced": true
+}

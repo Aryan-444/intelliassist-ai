@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: intelliassist-ai
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerCommand: >-
+      streamlit run app.py
+      --server.port $PORT
+      --server.address 0.0.0.0
+      --server.headless true
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PROFILE
+        value: lite
+      - key: VECTOR_DB
+        value: faiss
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false

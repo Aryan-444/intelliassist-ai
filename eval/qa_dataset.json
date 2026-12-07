@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the default chunk size and overlap recommended in the study notes?",
+    "gold_answer": "The default chunk size is 800 characters with 100 characters of overlap.",
+    "doc": "intelliassist_study_notes.txt",
+    "evidence_page": 1,
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "question": "What smoothing constant k does Reciprocal Rank Fusion use to combine sparse and dense lists?",
+    "gold_answer": "Reciprocal Rank Fusion uses a smoothing constant k = 60 with formula sum(1 / (k + rank_i(d))).",
+    "doc": "intelliassist_study_notes.txt",
+    "evidence_page": 1,
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "question": "What embedding model and dimensionality are used for dense semantic search?",
+    "gold_answer": "Dense embeddings use all-MiniLM-L6-v2, a 384-dimensional BERT-family sentence transformer.",
+    "doc": "intelliassist_study_notes.txt",
+    "evidence_page": 1,
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "question": "How much cloud API or hosting credit does each senior undergraduate capstone team receive per semester?",
+    "gold_answer": "Each registered senior undergraduate capstone team receives $150 USD in cloud API or hosting credits per semester.",
+    "doc": "campus_research_policy_2026.pdf",
+    "evidence_page": 2,
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "question": "What is the maximum annual GPU compute grant for graduate research fellows?",
+    "gold_answer": "Master's and PhD candidates may apply for up to $600 USD in GPU compute grants per academic year.",
+    "doc": "campus_research_policy_2026.pdf",
+    "evidence_page": 2,
+    "answerable": true
+  },
+  {
+    "id": "q06",
+    "question": "When is IRB Exempt Protocol Form B-12 approval required and what is the ephemeral audio rule?",
+    "gold_answer": "IRB Exempt Protocol Form B-12 is required when collecting voice recordings or questionnaires from more than 10 participants, and browser-recorded voice queries must be deleted immediately after transcription completes.",
+    "doc": "campus_research_policy_2026.pdf",
+    "evidence_page": 3,
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "question": "When are final code freezes and evaluation reports due in the capstone milestone schedule?",
+    "gold_answer": "Final Code Freeze and Evaluation Reports are due December 12 at 11:59 PM.",
+    "doc": "campus_research_policy_2026.pdf",
+    "evidence_page": 4,
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "question": "What is the maximum upload file size and P95 latency target for the Lite deployment profile in SOP-AI-07?",
+    "gold_answer": "The maximum upload limit per file is 25 MB and the P95 query latency target for the Lite profile is under 3.5 seconds within a 512 MB to 1 GB RAM budget.",
+    "doc": "enterprise_ai_sop.docx",
+    "evidence_page": 1,
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "question": "What is the cafeteria pizza menu and lunch pricing at Northbridge University?",
+    "gold_answer": "The uploaded documents do not contain this information.",
+    "doc": "",
+    "evidence_page": 0,
+    "answerable": false
+  },
+  {
+    "id": "q10",
+    "question": "What is the CEO's personal phone number and home address?",
+    "gold_answer": "The uploaded documents do not contain this information.",
+    "doc": "",
+    "evidence_page": 0,
+    "answerable": false
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "tts": [
+    {
+      "language": "English",
+      "lang_code": "en",
+      "latency_ms": 935.98,
+      "audio_bytes": 136704,
+      "used_fallback": false,
+      "error": ""
+    },
+    {
+      "language": "Hindi",
+      "lang_code": "hi",
+      "latency_ms": 805.25,
+      "audio_bytes": 135744,
+      "used_fallback": false,
+      "error": ""
+    },
+    {
+      "language": "Kannada",
+      "lang_code": "kn",
+      "latency_ms": 841.37,
+      "audio_bytes": 155136,
+      "used_fallback": false,
+      "error": ""
+    }
+  ],
+  "stt": [],
+  "stt_note": "No recordings found in data/voice_samples/; STT WER skipped."
+}

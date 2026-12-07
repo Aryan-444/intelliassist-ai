@@ -1,0 +1,16 @@
+.venv/
+.uv_cache/
+.git/
+.github/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+.chroma/
+.faiss_index/
+results/
+tests/
+eval/
+docs/IntelliAssist_AI.pptx
+docs/*.docx

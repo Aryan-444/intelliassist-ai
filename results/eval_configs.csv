@@ -1,0 +1,8 @@
+Configuration,Recall@3,Recall@5,MRR,Faithfulness,Answer_Relevancy,Context_Precision,Context_Recall,Abstention_Accuracy,Mean_Latency_ms,Metric_Backend
+C0_LLM_Only,0.0,0.0,0.0,0.0,0.1213,0.2,0.0,0.0,0.0,embedding_similarity_fallback
+C1_TFIDF,1.0,1.0,1.0,0.695,0.6251,0.87,0.5741,0.5,128.58,embedding_similarity_fallback
+C2_BM25,1.0,1.0,1.0,0.595,0.5251,0.775,0.4741,0.0,132.29,embedding_similarity_fallback
+C3_Dense_Baseline,1.0,1.0,1.0,0.595,0.5251,0.77,0.4741,0.0,192.6,embedding_similarity_fallback
+C4_Hybrid_RRF,1.0,1.0,1.0,0.595,0.5251,0.7733,0.4741,0.0,186.88,embedding_similarity_fallback
+C5_Hybrid_Rerank,1.0,1.0,1.0,0.595,0.5251,0.7756,0.4741,0.0,677.48,embedding_similarity_fallback
+C6_Hybrid_Rerank_Trust,1.0,1.0,1.0,0.795,0.7251,0.7756,0.6741,1.0,611.39,embedding_similarity_fallback

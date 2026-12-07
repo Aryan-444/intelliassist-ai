@@ -1,0 +1,183 @@
+{
+  "dataset_size": 10,
+  "answerable_count": 8,
+  "unanswerable_count": 2,
+  "generation_mode": "extractive_offline",
+  "reranker_active": true,
+  "configurations": [
+    {
+      "Configuration": "C0_LLM_Only",
+      "Recall@3": 0.0,
+      "Recall@5": 0.0,
+      "MRR": 0.0,
+      "Faithfulness": 0.0,
+      "Answer_Relevancy": 0.1213,
+      "Context_Precision": 0.2,
+      "Context_Recall": 0.0,
+      "Abstention_Accuracy": 0.0,
+      "Mean_Latency_ms": 0.0,
+      "Metric_Backend": "embedding_similarity_fallback"
+    },
+    {
+      "Configuration": "C1_TFIDF",
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Faithfulness": 0.695,
+      "Answer_Relevancy": 0.6251,
+      "Context_Precision": 0.87,
+      "Context_Recall": 0.5741,
+      "Abstention_Accuracy": 0.5,
+      "Mean_Latency_ms": 128.58,
+      "Metric_Backend": "embedding_similarity_fallback"
+    },
+    {
+      "Configuration": "C2_BM25",
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Faithfulness": 0.595,
+      "Answer_Relevancy": 0.5251,
+      "Context_Precision": 0.775,
+      "Context_Recall": 0.4741,
+      "Abstention_Accuracy": 0.0,
+      "Mean_Latency_ms": 132.29,
+      "Metric_Backend": "embedding_similarity_fallback"
+    },
+    {
+      "Configuration": "C3_Dense_Baseline",
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Faithfulness": 0.595,
+      "Answer_Relevancy": 0.5251,
+      "Context_Precision": 0.77,
+      "Context_Recall": 0.4741,
+      "Abstention_Accuracy": 0.0,
+      "Mean_Latency_ms": 192.6,
+      "Metric_Backend": "embedding_similarity_fallback"
+    },
+    {
+      "Configuration": "C4_Hybrid_RRF",
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Faithfulness": 0.595,
+      "Answer_Relevancy": 0.5251,
+      "Context_Precision": 0.7733,
+      "Context_Recall": 0.4741,
+      "Abstention_Accuracy": 0.0,
+      "Mean_Latency_ms": 186.88,
+      "Metric_Backend": "embedding_similarity_fallback"
+    },
+    {
+      "Configuration": "C5_Hybrid_Rerank",
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Faithfulness": 0.595,
+      "Answer_Relevancy": 0.5251,
+      "Context_Precision": 0.7756,
+      "Context_Recall": 0.4741,
+      "Abstention_Accuracy": 0.0,
+      "Mean_Latency_ms": 677.48,
+      "Metric_Backend": "embedding_similarity_fallback"
+    },
+    {
+      "Configuration": "C6_Hybrid_Rerank_Trust",
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Faithfulness": 0.795,
+      "Answer_Relevancy": 0.7251,
+      "Context_Precision": 0.7756,
+      "Context_Recall": 0.6741,
+      "Abstention_Accuracy": 1.0,
+      "Mean_Latency_ms": 611.39,
+      "Metric_Backend": "embedding_similarity_fallback"
+    }
+  ],
+  "ablation": [
+    {
+      "chunk_size": 400,
+      "chunk_overlap": 0,
+      "num_chunks": 33,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 13.51
+    },
+    {
+      "chunk_size": 400,
+      "chunk_overlap": 100,
+      "num_chunks": 34,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 12.68
+    },
+    {
+      "chunk_size": 400,
+      "chunk_overlap": 200,
+      "num_chunks": 34,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 12.48
+    },
+    {
+      "chunk_size": 800,
+      "chunk_overlap": 0,
+      "num_chunks": 16,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 12.69
+    },
+    {
+      "chunk_size": 800,
+      "chunk_overlap": 100,
+      "num_chunks": 16,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 12.28
+    },
+    {
+      "chunk_size": 800,
+      "chunk_overlap": 200,
+      "num_chunks": 16,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 13.27
+    },
+    {
+      "chunk_size": 1200,
+      "chunk_overlap": 0,
+      "num_chunks": 11,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 12.99
+    },
+    {
+      "chunk_size": 1200,
+      "chunk_overlap": 100,
+      "num_chunks": 11,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 13.33
+    },
+    {
+      "chunk_size": 1200,
+      "chunk_overlap": 200,
+      "num_chunks": 11,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR": 1.0,
+      "Mean_Latency_ms": 15.29
+    }
+  ]
+}
