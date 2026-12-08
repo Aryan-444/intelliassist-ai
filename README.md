@@ -95,7 +95,7 @@ cp .env.example .env
 ```
 Set your API key and **explicit model name** (never hard-coded in source files):
 - `LLM_PROVIDER=gemini` (or `openai`)
-- `GOOGLE_API_KEY=...` and `GEMINI_MODEL=...` (default recommended in `.env.example`: `gemini-2.5-flash`)
+- `GOOGLE_API_KEY=...` and `GEMINI_MODEL=...` (default recommended in `.env.example`: `gemini-3.5-flash-lite`)
 - `OPENAI_API_KEY=...` and `OPENAI_MODEL=...` (default recommended in `.env.example`: `gpt-4o-mini`)
 
 **Where to check current official model names:**

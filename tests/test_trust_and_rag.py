@@ -111,7 +111,7 @@ def test_grounding_and_abstention() -> None:
 
 
 def test_missing_api_key_raises_friendly_error() -> None:
-    cfg = AppConfig(llm_provider="gemini", google_api_key=None, gemini_model="gemini-2.5-flash")
+    cfg = AppConfig(llm_provider="gemini", google_api_key=None, gemini_model="gemini-3.5-flash-lite")
     with pytest.raises(LLMConfigurationError, match="GOOGLE_API_KEY"):
         build_chat_model(cfg)
 
@@ -124,7 +124,7 @@ def test_rag_pipeline_end_to_end_with_mocked_llm() -> None:
     cfg = AppConfig.from_env()
     cfg.llm_provider = "gemini"
     cfg.google_api_key = "test-key"
-    cfg.gemini_model = "gemini-2.5-flash"
+    cfg.gemini_model = "gemini-3.5-flash-lite"
 
     doc = ingest_file(cfg.sample_docs_dir / "campus_research_policy_2026.pdf")
     chunks = chunk_documents([doc], chunk_size=600, chunk_overlap=100)

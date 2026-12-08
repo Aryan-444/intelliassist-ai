@@ -19,7 +19,7 @@ This guide covers deploying **IntelliAssist AI** so it is accessible from anywhe
    ```toml
    LLM_PROVIDER = "gemini"
    GOOGLE_API_KEY = "your-actual-google-api-key"
-   GEMINI_MODEL = "gemini-2.5-flash"
+   GEMINI_MODEL = "gemini-3.5-flash-lite"
    PROFILE = "lite"
    VECTOR_DB = "faiss"
    ```
@@ -40,7 +40,7 @@ This guide covers deploying **IntelliAssist AI** so it is accessible from anywhe
 3. **Environment Variables**:
    In Render -> **Environment**, add your secret keys:
    - `GOOGLE_API_KEY` (and/or `OPENAI_API_KEY`)
-   - Verify `GEMINI_MODEL` (default `gemini-2.5-flash`), `OPENAI_MODEL` (default `gpt-4o-mini`), `PROFILE=lite`, `VECTOR_DB=faiss`.
+   - Verify `GEMINI_MODEL` (default `gemini-3.5-flash-lite`), `OPENAI_MODEL` (default `gpt-4o-mini`), `PROFILE=lite`, `VECTOR_DB=faiss`.
 4. **RAM Tip**: Render's free tier provides 512 MB RAM. Keep `PROFILE=lite` and `VECTOR_DB=faiss`, and use **Clear index** in the sidebar when switching large document batches.
 
 ---

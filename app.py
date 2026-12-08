@@ -491,7 +491,7 @@ def _render_sidebar() -> AppConfig:
             model_val = st.text_input(
                 "Gemini Model (from GEMINI_MODEL)",
                 value=cfg.gemini_model or "",
-                placeholder="e.g. gemini-2.5-flash",
+                placeholder="e.g. gemini-3.5-flash-lite",
                 help="Check https://ai.google.dev/gemini-api/docs/models",
             )
             cfg.gemini_model = model_val.strip() or None

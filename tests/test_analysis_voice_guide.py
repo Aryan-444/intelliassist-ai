@@ -67,7 +67,7 @@ def test_voice_spoken_text_commands_and_tts_stt() -> None:
     assert "hi-IN" in html
 
     # Missing API key returns friendly STT error
-    cfg = AppConfig(profile="lite", google_api_key=None, gemini_model="gemini-2.5-flash")
+    cfg = AppConfig(profile="lite", google_api_key=None, gemini_model="gemini-3.5-flash-lite")
     stt_err = transcribe_audio_bytes(b"RIFF....WAVEfmt ", cfg, language="English")
     assert stt_err.error is not None
 
